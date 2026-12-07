@@ -41,26 +41,25 @@ const REPOS: RepoData[] = [
     url: "https://github.com/PrimeIntellect-ai/prime-rl",
   },
   {
-    owner: "willccbb",
+    owner: "PrimeIntellect-ai",
     repo: "verifiers",
-    url: "https://github.com/willccbb/verifiers",
+    url: "https://github.com/PrimeIntellect-ai/verifiers",
   },
   {
     owner: "PrimeIntellect-ai",
-    repo: "prime-environments",
-    url: "https://github.com/PrimeIntellect-ai/prime-environments",
+    repo: "prime-envs",
+    url: "https://github.com/PrimeIntellect-ai/prime-envs",
   },
 ];
 
 const FALLBACK_DESCRIPTIONS: Record<string, string> = {
   "PrimeIntellect-ai/prime-rl": "Decentralized RL Training at Scale",
-  "willccbb/verifiers": "Verifiers for LLM Reinforcement Learning",
-  "PrimeIntellect-ai/prime-environments": "Environments for distributed AI training",
+  "PrimeIntellect-ai/verifiers": "Verifiers for LLM Reinforcement Learning",
+  "PrimeIntellect-ai/prime-envs": "Environments by the Prime Intellect Research Team",
 };
 
 const FALLBACK_AVATARS: Record<string, string> = {
   "PrimeIntellect-ai": "https://avatars.githubusercontent.com/u/163882149?s=200&v=4",
-  "willccbb": "https://avatars.githubusercontent.com/u/7961990?v=4",
 };
 
 function RepoCard({ repoData, githubData }: { repoData: RepoData; githubData?: GitHubRepo | null }) {
