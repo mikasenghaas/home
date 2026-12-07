@@ -44,7 +44,11 @@ function HeroText() {
         Hi <span className="inline-block animate-wiggle"> 👋🏻</span>, I&apos;m
         Mika.
       </strong>{" "}
-      <span>I am a master student at{" "}</span>
+      <span>I am a research engineer at{" "}</span>
+      <a href="https://x.com/primeintellect" target="_blank">
+        Prime Intellect
+      </a>
+      <span> and an MSc graduate from{" "}</span>
       <Tooltip>
         <TooltipTrigger asChild>
           <a href="https://epfl.ch" target="_blank">
@@ -56,12 +60,8 @@ function HeroText() {
             École Polytechnique Fédérale de Lausanne
           </span>
         </TooltipContent>
-        <span> and research engineer at{" "}
-          <a href="https://x.com/primeintellect" target="_blank">
-            Prime Intellect
-          </a>.
-        </span>
       </Tooltip>
+      <span>.</span>
     </div>
   );
 }
